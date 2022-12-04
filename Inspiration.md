@@ -19,3 +19,5 @@ CircleCI
 DroneCI  
 <img width="1673" alt="url" src="https://user-images.githubusercontent.com/2933061/156915748-72371824-580f-4591-a163-b8ee56f5e9ba.png">
 
+[mindmeister.com/map/1466264517](https://t.co/eCjx9IMSAf)
+![image](https://user-images.githubusercontent.com/2933061/205476908-f84d1393-5c2b-49b3-b304-e1627e9ad244.png)
